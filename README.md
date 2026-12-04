@@ -26,6 +26,10 @@ assistant reads real device data instead of guessing.
 Everything I run at home, I run the way I would run it at work: pinned images,
 backups that actually restore, and logs that answer questions.
 
+## Where I am
+
+Bangkok, Thailand. Open to remote, and to on-site if the team is worth it.
+
 ## Currently
 
 Looking for a senior backend or platform role where the infrastructure is the
